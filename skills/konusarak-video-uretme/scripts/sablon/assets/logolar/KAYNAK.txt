@@ -1,0 +1,5 @@
+Shipped with this repository, from simple-icons 16.41.0 (CC0-1.0):
+  claude anthropic googlegemini perplexity notion github youtube instagram x
+Downloaded by scripts/indir.py, from @lobehub/icons-static-svg 1.107.0 (MIT):
+  openai deepseek claude-renkli gemini-renkli
+All trademarks belong to their owners. The logos are only used in representative interfaces with an EXAMPLE label.

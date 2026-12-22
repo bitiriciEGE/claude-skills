@@ -1,0 +1,44 @@
+/* Voice-trace design language (dil.json {"dil":"ses-izi"}). One font, light blue background, navy line, one yellow. */
+@font-face { font-family: "Ses Izi"; src: url("fonts/bahnschrift.ttf"); font-weight: 300 700; }
+.si { position: absolute; inset: 0; overflow: hidden; background: #cfe0ea; color: #16264d; font-family: "Ses Izi", sans-serif; }
+.si-dunya { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform: var(--si-tasi, translateY(-110px)); }
+.si-svg { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+.si-cizgi { fill: none; stroke: #16264d; stroke-width: 13; stroke-linejoin: round; stroke-linecap: round; }
+.si-dolgu { fill: #f3b400; } .si-kontur { stroke: #16264d; stroke-width: 11; stroke-linejoin: round; }
+.si-foto-iz .si-cizgi { stroke: #fff; stroke-width: 6; }
+.si-foto { position: absolute; background-size: cover; }
+.si-golge { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(8,14,30,.78) 72%); }
+.si-kaynak { position: absolute; font-size: 28px; font-weight: 400; color: #fff; background: rgba(8,14,30,.62); padding: 3px 10px; white-space: nowrap; }
+.si-yazi { position: absolute; font-size: 44px; font-weight: 600; white-space: nowrap; }
+.si-logo { position: absolute; } .si-logo svg { width: 100%; height: 100%; display: block; }
+.altyazi-si { text-align: left !important; } .altyazi-si .ay-ic { font: 600 58px/1.1 "Ses Izi", sans-serif !important; background: none !important; letter-spacing: 0 !important; color: var(--si-yazi, #17191c) !important; padding: 0 !important; text-shadow: none !important; }
+.altyazi-si.koyu .ay-ic { color: #fff !important; text-shadow: 0 2px 18px rgba(0,0,0,.8) !important; } .altyazi-si .vurgu { color: inherit !important; }
+
+/* drawing styles (sesizi.js KALEM) */
+.si-svg path { stroke-linejoin: round; stroke-linecap: round; }
+.kb-golge2, .kb-golge, .kb-kenar, .kb-govde, .kb-isik, .nk-golge, .nk-ip, .nk-bukum, .nk-isik { fill: none; }
+.si { --k0: #04382a; --k1: #0b7a58; --k2: #16a878; --k3: #7fe9c3; --z1: #efe9dd; --z2: #cfc6b6; --y: #1d1a16; --ah: url(doku/ahsap-ceviz.jpg); --ay: #2c170b; --lg: #f6ead6; }
+.si[data-renk="mavi"] { --k0: #0b1c66; --k1: #1f49d6; --k2: #4c7bff; --k3: #c3d5ff; --z1: #f1e3e0; --z2: #d3bfbd; --y: #211a2b; --ah: url(doku/ahsap-hus.jpg); --ay: #8d6a3e; --lg: #211a2b; }
+.si[data-renk="gece"] { --k0: #7a2600; --k1: #f06414; --k2: #ff9447; --k3: #ffe0bd; --z1: #2f5560; --z2: #16303a; --y: #fdf3e6; --ah: url(doku/ahsap-mese.jpg); --ay: #553513; --lg: #20140a; }
+.si[data-renk="kirmizi"] { --k0: #5d0f14; --k1: #b81c23; --k2: #e0444a; --k3: #ffd6cd; --z1: #e2e2dd; --z2: #c0c2c1; --y: #17191c; --ah: url(doku/ahsap.jpg); --ay: #6b3714; --lg: #17191c; }
+/* light from the top left: background light there, dark at the bottom right; the concrete relief stays through blending */
+.si[data-cizim="kablo"] { background: radial-gradient(120% 80% at 22% 18%, var(--z1), var(--z2)), url(doku/beton.jpg) center/auto 1920px; background-blend-mode: multiply; background-color: #fff; color: var(--y); }
+.si.si[data-cizim="kablo"] { background: linear-gradient(rgba(255,255,255,.0),rgba(0,0,0,.12)), radial-gradient(120% 80% at 22% 18%, var(--z1), var(--z2)), url(doku/beton.jpg) center/auto 1920px; background-blend-mode: normal, hard-light, normal; }
+.kb-orta, .kb-yansi { fill: none; }
+.kb-golge2 { stroke: rgba(8,10,14,.34); stroke-width: 30; transform: translate(24px, 34px); filter: blur(15px); } .kb-golge { stroke: rgba(8,10,14,.5); stroke-width: 25; transform: translate(9px, 13px); filter: blur(5px); }
+.kb-kenar { stroke: var(--k0); stroke-width: 28; } .kb-govde { stroke: var(--k1); stroke-width: 22; transform: translate(-1px, -1px); filter: blur(1.6px); } .kb-orta { stroke: var(--k2); stroke-width: 11; transform: translate(-3px, -4px); filter: blur(2px); }
+.kb-yansi { stroke: var(--k2); stroke-width: 2; opacity: .55; transform: translate(7px, 8px); filter: blur(1px); } .kb-isik { stroke: var(--k3); stroke-width: 4; transform: translate(-5px, -6px); filter: blur(.7px); }
+.kablo-dolgu { filter: drop-shadow(5px 7px 3px rgba(8,10,14,.45)) drop-shadow(20px 28px 16px rgba(8,10,14,.38)); }
+.kablo-dolgu .dl-yan { stroke-width: 2; } .kablo-dolgu .dl-ic { stroke: var(--ay); stroke-width: 1.5; } .kablo-dolgu .dl-isik { stroke: none; }
+.kablo-dolgu .dl-ust { fill: rgba(255,244,225,.26); stroke: rgba(255,240,215,.6); stroke-width: 2.5; } .kablo-dolgu .dl-kenar { fill: none; stroke: rgba(255,240,215,.42); transform: translate(2px, 3px); stroke-width: 2.5; }
+.si[data-cizim="hat"] { background: #d3dcb4; color: #3a1030; }
+.ht-uc { fill: #3a1030; stroke: #3a1030; stroke-width: 3.5; } .ht-tara { fill: #df4a2f; } .ht-zemin { fill: #d3dcb4; }
+.si[data-cizim="hat"] .si-yazi { text-shadow: 0 0 5px #d3dcb4, 0 0 5px #d3dcb4, 0 0 9px #d3dcb4, 0 0 9px #d3dcb4; } .hat-dolgu .dl-ic { transform: translate(-9px, 9px); }
+.si[data-cizim="nakis"] { color: #fbeee6; background: repeating-linear-gradient(0deg, rgba(255,255,255,.055) 0 2px, rgba(0,0,0,.10) 2px 5px), repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, rgba(0,0,0,.09) 2px 5px), #17605f; }
+.nk-golge { stroke: rgba(0,20,22,.45); stroke-width: 15; stroke-dasharray: 17 15; transform: translate(3px, 6px); } .nk-ip { stroke: #fbe3da; stroke-width: 13; stroke-dasharray: 17 15; }
+.nk-bukum { stroke: rgba(150,70,70,.38); stroke-width: 12; stroke-dasharray: 2 4; stroke-linecap: butt !important; } .nk-isik { stroke: rgba(255,255,255,.75); stroke-width: 2.5; stroke-dasharray: 14 18; transform: translate(-1px, -3px); }
+.nakis-dolgu { filter: drop-shadow(3px 5px 2px rgba(0,20,22,.5)); } .nk-d1 { fill: #e8637a; } .nk-d2 { fill: #ffb0ba; } .nk-d3 { fill: #a93550; } .nakis-dolgu .dl-kenar { fill: none; stroke: #b93d57; stroke-width: 8; stroke-dasharray: 12 9; }
+/* logo badge: wooden disc, dark single-colour logo */
+.si-logo.rozet { box-sizing: border-box; padding: 18px; border-radius: 50%; color: var(--lg); background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.4), transparent 55%), var(--ah) center/420px; box-shadow: 2px 2px 0 var(--ay), 4px 4px 0 var(--ay), 6px 6px 0 var(--ay), 8px 8px 0 var(--ay), 10px 10px 0 var(--ay), 12px 12px 0 var(--ay), 24px 30px 22px rgba(8,10,14,.45), inset 2px 3px 0 rgba(255,240,215,.5); }
+/* text on wood: opposite tone of the wood */
+.si-yazi.tahta { color: var(--lg); font-weight: 700; }

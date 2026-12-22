@@ -1,0 +1,22 @@
+# secrets
+.env*
+.secrets/
+*.key
+*.pem
+credentials*.json
+# Python
+__pycache__/
+*.pyc
+.venv/
+# downloaded by skills/konusarak-video-uretme/scripts/indir.py
+skills/konusarak-video-uretme/scripts/sablon/assets/matter.min.js
+skills/konusarak-video-uretme/scripts/sablon/assets/logolar/openai.svg
+skills/konusarak-video-uretme/scripts/sablon/assets/logolar/deepseek.svg
+skills/konusarak-video-uretme/scripts/sablon/assets/logolar/claude-renkli.svg
+skills/konusarak-video-uretme/scripts/sablon/assets/logolar/gemini-renkli.svg
+# work files
+node_modules/
+work/
+*.mp4
+*.wav
+*.sqlite3

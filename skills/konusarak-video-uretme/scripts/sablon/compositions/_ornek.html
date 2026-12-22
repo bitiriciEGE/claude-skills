@@ -1,0 +1,36 @@
+<!-- Pattern for scene files. Copy to compositions/<scene-id>.html and replace every "ornek" with the scene id.
+     Rules: everything inside <template>; root #root, ids with the scene prefix (s03-...); use fromTo; times are local (0 = start of the scene);
+     the time of the cue word is in ipucu.json, written by kur.py. The visual event starts ~0.1 s before the cue word. -->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #ornek-dunya { position: absolute; inset: 0; }
+  </style>
+  <div id="root" data-composition-id="ornek" data-width="1080" data-height="1920">
+    <div class="sahne">
+      <div class="zemin" id="ornek-zemin"></div>
+      <div id="ornek-dunya" class="dunya">
+        <div id="ornek-laptop" data-prop="laptop" style="left:150px; top:560px; width:780px;">
+          <div data-prop="pencere" data-uygulama="claude" id="ornek-pencere" style="position:absolute; inset:0;">
+            <div class="balon ben" id="ornek-soru"></div>
+          </div>
+        </div>
+        <div id="ornek-imlec" data-prop="imlec" style="left:700px; top:1150px;"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="ornek"]');
+      if (window.anaStil && !root.querySelector(".sahne").dataset.stil)
+        root.querySelector(".sahne").dataset.stil = window.anaStil;
+      P.kur(root);
+      const tl = gsap.timeline({ paused: true });
+      const t1 = A.laptopAc(tl, "#ornek-laptop", 0.1);                 // the object enters on the word that names it
+      A.imlec(tl, "#ornek-imlec", t1, -260, -330);                       // action: the cursor moves to the input box
+      A.tik(tl, "#ornek-imlec", null, t1 + 0.6);
+      A.yaz(tl, "#ornek-soru", t1 + 0.7, "Summarise this recording");             // the result is readable in the same scene
+      window.__timelines["ornek"] = tl;
+    })();
+  </script>
+</template>

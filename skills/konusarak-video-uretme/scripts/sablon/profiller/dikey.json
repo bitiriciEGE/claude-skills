@@ -1,0 +1,8 @@
+{
+  "ad": "dikey",
+  "genislik": 1080, "yukseklik": 1920, "fps": 30, "resolution": "portrait",
+  "safe": {"ust": 288, "alt": 672, "sol": 120, "sag": 192, "not": "common safe area of Reels/Shorts/TikTok in HyperFrames check (288-1248 px vertical, 120-888 px horizontal)"},
+  "altyazi": {"acik": true, "alt_kenar_y": 1236, "sol": 120, "sag": 300, "not": "TikTok widens the right rail below 840 px: captions between 120 and 780 px", "en_cok_kelime": 3, "bosluk_ms": 150, "boyut": 56, "max_genislik": 640},
+  "tempo": {"max_static_sec": 1.5, "uyari_static_sec": 1.2, "gorsel_degisim_sn": [2, 3], "hareket_10sn": 10, "beat_interval_sn": 8, "olay_ort_sn": 2.5, "olay_tavan_sn": 4, "tasinan_oran": 0.5},
+  "metin": {"en_kucuk_px": 28, "baslik_carpani": 1.35, "max_words_per_frame": 12}
+}

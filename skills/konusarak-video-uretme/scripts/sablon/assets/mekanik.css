@@ -1,0 +1,3 @@
+/* mekanik.js: the cable/wood classes come from sesizi.css; only container and text here */
+.mek { position: absolute; } .mek-svg { position: absolute; inset: 0; width: 100% !important; height: 100% !important; overflow: visible; }
+.mek-yazi { font-family: "Ses Izi", sans-serif; font-weight: 700; }

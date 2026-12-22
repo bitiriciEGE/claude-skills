@@ -1,0 +1,18 @@
+{
+  "$aciklama": "One card per sentence. Every scene in storyboard_final.json has these fields; write 'none' instead of leaving a field empty.",
+  "id": "s01",
+  "source": [{"start": 0, "end": 0}],
+  "edit": {"start": 0, "end": 0},
+  "voice": "the sentence itself (from the corrected transcript)",
+  "cue_word": "cue word: visual event and foley are tied to the time of this word",
+  "pattern": "birebir | sayi | karsilastirma | mekanizma | surec | risk | metafor | kapanis",
+  "prop": "prop(s) from library.md, separated by commas",
+  "goal": "what the viewer should understand here (what the voice alone cannot give)",
+  "action": "action on screen: starting state -> action -> visible result",
+  "camera": "camera; fixed unless the user asks for movement",
+  "sound": "foley: tik | kayma | muhur | pop | tus | hata | ding | none",
+  "focus": "single visual focus",
+  "transition": "entry into this scene: object carried over | colour spill | whip | morph | hard cut ...",
+  "claims": [],
+  "lock": null
+}

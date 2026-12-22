@@ -1,0 +1,192 @@
+[
+  {
+    "id": "baski",
+    "ad": "Print workshop",
+    "renk": "f7eedb 262119 b03723",
+    "font": "Georgia",
+    "doku": "nokta",
+    "hareket": "damga",
+    "ses": "muhur",
+    "tarif": "To test a claim, cut a hole in the document so that the evidence below shows"
+  },
+  {
+    "id": "devre",
+    "ad": "Circuit trace",
+    "renk": "081e26 bff8e4 54e5ad",
+    "font": "Consolas",
+    "doku": "kare",
+    "hareket": "iz",
+    "ses": "tik",
+    "tarif": "For causality, close the switch and light the lamps along the trace"
+  },
+  {
+    "id": "kesit",
+    "ad": "Machine section",
+    "renk": "10254c f2f6ff 80cdff",
+    "font": "Consolas",
+    "doku": "kare",
+    "hareket": "ayir",
+    "ses": "kayma",
+    "tarif": "Separate a complex system into layers and pull out the faulty part"
+  },
+  {
+    "id": "kolaj",
+    "ad": "Paper collage",
+    "renk": "f5dec6 342034 973757",
+    "font": "Georgia",
+    "doku": "cizgi",
+    "hareket": "yirt",
+    "ses": "kayma",
+    "tarif": "Show the difference between two periods under torn paper"
+  },
+  {
+    "id": "veri",
+    "ad": "Data lens",
+    "renk": "101528 f3f2ff b8abff",
+    "font": "Arial",
+    "doku": "nokta",
+    "hareket": "yuksel",
+    "ses": "ding",
+    "tarif": "Build a change in numbers from objects at the same scale and bracket the difference"
+  },
+  {
+    "id": "gazete",
+    "ad": "Newspaper column",
+    "renk": "f5f4ed 21211e 993128",
+    "font": "Georgia",
+    "doku": "duz",
+    "hareket": "perde",
+    "ses": "tus",
+    "tarif": "In a news text reveal the source line and keep the quote in context"
+  },
+  {
+    "id": "tahta",
+    "ad": "Workshop board",
+    "renk": "113a31 fcf5d8 f6d277",
+    "font": "Trebuchet MS",
+    "doku": "nokta",
+    "hareket": "iz",
+    "ses": "tik",
+    "tarif": "When teaching, draw the links between the parts"
+  },
+  {
+    "id": "vitrin",
+    "ad": "Product showcase",
+    "renk": "f5f6fb 1b263a 264cc8",
+    "font": "Arial",
+    "doku": "duz",
+    "hareket": "yuksel",
+    "ses": "pop",
+    "tarif": "Lift the lid of the product and show the feature at work"
+  },
+  {
+    "id": "terminal",
+    "ad": "Command line",
+    "renk": "101419 def8dc 94ee83",
+    "font": "Consolas",
+    "doku": "cizgi",
+    "hareket": "perde",
+    "ses": "tus",
+    "tarif": "Type the command and animate how the file really changes"
+  },
+  {
+    "id": "atlas",
+    "ad": "Route atlas",
+    "renk": "f3ecd5 243736 006a67",
+    "font": "Georgia",
+    "doku": "kare",
+    "hareket": "iz",
+    "ses": "tik",
+    "tarif": "On a fixed map open the route between two points and move the load"
+  },
+  {
+    "id": "dosya",
+    "ad": "Archive desk",
+    "renk": "25221d fbeed0 f4ae62",
+    "font": "Georgia",
+    "doku": "cizgi",
+    "hareket": "ayir",
+    "ses": "muhur",
+    "tarif": "In a chronology separate the cards and align the shared date"
+  },
+  {
+    "id": "ritim",
+    "ad": "Typographic mechanics",
+    "renk": "25152d fff1fa ff92be",
+    "font": "Arial Black",
+    "doku": "duz",
+    "hareket": "damga",
+    "ses": "pop",
+    "tarif": "Turn the letters of a single verb into physical objects"
+  },
+  {
+    "id": "prizma",
+    "ad": "Optical prism",
+    "renk": "181535 f2f4ff 75e0fa",
+    "font": "Trebuchet MS",
+    "doku": "nokta",
+    "hareket": "ayir",
+    "ses": "ding",
+    "tarif": "Show different results of one input as separating paths of light"
+  },
+  {
+    "id": "kurgu",
+    "ad": "Editing desk",
+    "renk": "222329 fafafa fbc055",
+    "font": "Consolas",
+    "doku": "kare",
+    "hareket": "yirt",
+    "ses": "tik",
+    "tarif": "Remove the gap from the timeline and join the two parts"
+  },
+  {
+    "id": "iskelet",
+    "ad": "Swiss grid",
+    "renk": "fafafa 131518 bd3114",
+    "font": "Arial",
+    "doku": "kare",
+    "hareket": "perde",
+    "ses": "tik",
+    "tarif": "In a comparison put the products on a common base and open up the difference"
+  },
+  {
+    "id": "doku",
+    "ad": "Linocut",
+    "renk": "ffe5b5 302417 824329",
+    "font": "Georgia",
+    "doku": "nokta",
+    "hareket": "damga",
+    "ses": "muhur",
+    "tarif": "Tell a production process through the print that passes from block to surface"
+  },
+  {
+    "id": "gece",
+    "ad": "Night cinema",
+    "renk": "100f13 fef5e8 f79356",
+    "font": "Georgia",
+    "doku": "duz",
+    "hareket": "perde",
+    "ses": "kayma",
+    "tarif": "For suspense move the light of a fixed scene from the object to the result"
+  },
+  {
+    "id": "akim",
+    "ad": "Flow desk",
+    "renk": "e4f6fb 132f45 00628c",
+    "font": "Trebuchet MS",
+    "doku": "cizgi",
+    "hareket": "yuksel",
+    "ses": "pop",
+    "tarif": "Show a bottleneck with parts that pile up and are released"
+  },
+  {
+    "id": "mercek",
+    "ad": "Editorial review",
+    "renk": "f3efe9 292139 7439ac",
+    "font": "Georgia",
+    "doku": "duz",
+    "hareket": "yirt",
+    "ses": "kayma",
+    "tarif": "Open the drawing over a photo and match mechanism and real part"
+  }
+]
